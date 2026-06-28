@@ -1,21 +1,41 @@
-＜！DOCTYPE html＞
-＜html lang="ja"＞
-＜head＞
-＜meta charset="UTF-8"＞
-＜title＞Hello World＜/title＞
-＜/head＞
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random 4koma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Emblema+One&family=Shippori+Antique&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="inner">
+      <div class="layout">
+        <aside class="sideBar">
+          <div class="sideBarContainer">
+            <h1 class="title">Random 4koma</h1>
+            <p class="text">4コマをランダムに表示します</p>
+            <button id="randomButton">もう一本読む</button>
+          </div>
 
-＜body＞
-<header>
-  <h1>Random 4koma</h1>
-  <p>アクセスするごとに4コマをランダムに表示します</p>
-</header>
-<main>
+          <footer>
+            <p>Copyright © 2026 OzkC</p>
+          </footer>
+        </aside>
 
-</main>
-<footer>
-<p>Copyright © 2026 Example Company</p>
-</footer>
-＜/body＞
-＜/html＞
+        <main class="comicArea">
+          <div id="4koma-container">
+            <img id="4koma" src="#" />
+          </div>
+        </main>
+      </div>
+    </div>
 
+    <script src="js/script.js" defer></script>
+  </body>
+</html>

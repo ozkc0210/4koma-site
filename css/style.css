@@ -1,0 +1,78 @@
+:root {
+  --color-text: #333;
+  --color-bg: #fff;
+  --color-primary: #3c8cee;
+
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 32px;
+
+  --radius: 8px;
+
+  --font-title: "Emblema One", sans-serif;
+  --font-text: "Shippori Antique", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  font-family: var(--font-text), sans-serif;
+  font-size: 100%;
+  line-height: 1.2;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+}
+
+.inner {
+  width: min(100% - 64px, 1300px);
+  margin-inline: auto;
+}
+.layout {
+  display: flex;
+}
+.sideBar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  margin-right: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+.comicArea {
+  flex: 1;
+}
+.sideBar .title {
+  margin-top: var(--space-lg);
+  margin-bottom: var(--space-md);
+  letter-spacing: 0.08em;
+  font-family: var(--font-title);
+}
+.sideBar .text {
+  margin-bottom: var(--space-lg);
+}
+.sideBar button {
+  appearance: none;
+  border: none;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: var(--color-text) 2px solid;
+  padding: 14px 50px;
+  border-radius: 100px;
+  font-size: 1.2rem;
+  font-family: var(--font-text);
+  cursor: pointer;
+  transition: 0.2s;
+
+  &:hover {
+    background: #2563eb;
+    color: var(--color-bg);
+  }
+}
+.sideBar footer > p {
+  margin-bottom: var(--space-lg);
+}
