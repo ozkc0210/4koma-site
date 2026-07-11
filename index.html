@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Emblema+One&family=Shippori+Antique&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Emblema+One&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shippori+Antique&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/reset.css" />
@@ -15,23 +15,26 @@
   </head>
   <body>
     <div class="inner">
-      <div class="layout">
-        <aside class="sideBar">
-          <div class="sideBarContainer">
-            <h1 class="title">Random 4koma</h1>
-            <p class="text">4コマをランダムに表示します</p>
+      <div class="information">
+        <header class="header">
+          <h1 class="title">Random 4koma</h1>
+          <p class="text">4コマをランダムに表示します</p>
+        </header>
+        <div class="layout">
+          <div class="status">
+            <p class="complete" id="complete">complete</p>
+            <p class="count" id="count">0/12</p>
+          </div>
+          <div class="actions">
             <button id="randomButton">もう一本読む</button>
+            <footer class="footer">Copyright © 2026 OzkC</footer>
           </div>
+        </div>
+      </div>
 
-          <footer>
-            <p>Copyright © 2026 OzkC</p>
-          </footer>
-        </aside>
-
+      <div class="contents">
         <main class="comicArea">
-          <div id="4koma-container">
-            <img id="4koma" src="#" />
-          </div>
+          <img id="4koma" src="#" />
         </main>
       </div>
     </div>
